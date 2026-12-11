@@ -162,7 +162,7 @@ The findings should be interpreted within the limitations of the dataset and ana
 
 - [Python Analysis Notebook](notebooks/Hotel_booking_analysis.ipynb)
 - [Power BI Dashboard](powerbi/Hospitality_Booking_Revenue_Analysis.pbix)
-- [Data Dictionary](data_dictionary.md)
+- [Data Dictionary](data_dictionary.md.pdf)
 - [Raw Dataset](data/raw/hotel_bookings.csv)
 - [Cleaned Dataset](data/cleaned/hotel_bookings_cleaned.csv)
 
