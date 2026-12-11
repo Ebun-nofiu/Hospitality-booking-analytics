@@ -83,6 +83,14 @@ Slicers for hotel, year, deposit type and duplicate rows apply across all three 
 
 ## Dashboard preview
 
+### 1. Executive Overview
+![Executive Overview](visuals/dashboard_screenshots/executive-overview.png)
+
+### 2. Revenue & Booking Trends
+![Revenue and Booking Trends](visuals/dashboard_screenshots/revenue-trends.png)
+
+### 3. Cancellations, Customers & Channels
+![Cancellations, Customers and Channels](visuals/dashboard_screenshots/cancellations-channels.png)
 
 ## Key findings
 **1. Non Refund bookings account for a disproportionate share of cancellations**<br>
