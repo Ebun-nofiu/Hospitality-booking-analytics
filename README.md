@@ -27,7 +27,7 @@ Hotel Booking Demand by Nuno António, Ana Almeida and Luís Nunes (2019)<br>
 **Coverage:** arrivals from July 2015 to August 2017<br>
 **Properties:** City Hotel and Resort Hotel, both in Portugal<br>
 
-The data includes reservation details, arrival dates, guest counts, booking channels, deposit types, room types, average daily rates (ADR) and reservation outcomes. See
+The data includes reservation details, arrival dates, guest counts, booking channels, deposit types, room types, average daily rates (ADR) and reservation outcomes. See [data_dictionary](data_dictionary.md.pdf) for a description of every column.
 
 Repository structure
 
