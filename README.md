@@ -158,7 +158,16 @@ The findings should be interpreted within the limitations of the dataset and ana
 • **Cancellation interpretation:** The cancellation indicator combines cancellations and no-shows. Associations identified in the analysis do not establish causation.<br>
 
 
+## Project Files
 
+- [Python Analysis Notebook](notebooks/Hotel_booking_analysis.ipynb)
+- [Power BI Dashboard](powerbi/Hospitality_Booking_Revenue_Analysis.pbix)
+- [Data Dictionary](data_dictionary.md)
+- [Raw Dataset](data/raw/hotel_bookings.csv)
+- [Cleaned Dataset](data/cleaned/hotel_bookings_cleaned.csv)
+
+## Author
+**Ebunoluwa Nofiu**, Data Analyst
 
 
 
